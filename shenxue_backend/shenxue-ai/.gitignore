@@ -1,0 +1,75 @@
+﻿# 鐜鍙橀噺
+.env
+.env.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 铏氭嫙鐜
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 鏃ュ織
+*.log
+logs/
+
+# 鏁版嵁搴?*.db
+*.sqlite3
+
+# Docker
+.dockerignore
+!.dockerignore
+
+# 闈欐€佹枃浠跺拰涓婁紶鏂囦欢
+viz-service/static/images/*.png
+viz-service/static/images/*.jpg
+viz-service/static/images/*.jpeg
+viz-service/static/images/*.gif
+
+# 涓存椂鏂囦欢
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# 娴嬭瘯瑕嗙洊鐜?.coverage
+htmlcov/
+.pytest_cache/
+
+# Redis鏁版嵁
+dump.rdb
+
+# 澶囦唤鏂囦欢
+*.bak
+*.backup 
